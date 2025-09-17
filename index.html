@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsive 2</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/79150205ce.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="bar">
+        <div class="logo">
+            <h1>SAMPRO - dev</h1>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="navbar" id="navbar">
+            <li><a href="#" >Acceuil</a></li>
+            <li><a href="#">Episode</a></li>
+            <li><a href="#">Jeux</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </header>
+    <section class="home">
+        <h1>Saison 2</h1>
+        <p>"Attachez vos ceintures, le compte à rebours est terminé : SAMPRO est de retour avec une nouvelle saison qui promet de vous tenir en haleine du premier au dernier épisode !"</p>
+        <div class="btn">
+            <button><i class="fa-solid fa-circle-play"></i> Bande annonce</button>
+        </div>
+    </section>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navbar = document.getElementById('navbar');
+        
+        hamburger.addEventListener('click', () => {
+            navbar.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
